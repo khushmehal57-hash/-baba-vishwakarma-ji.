@@ -1,0 +1,18 @@
+{
+  "name": "ਬਾਬਾ ਵਿਸ਼ਵਕਰਮਾ ਜੀ",
+  "short_name": "ਬਾਬਾ ਵਿਸ਼ਵਕਰਮਾ",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff4df",
+  "theme_color": "#7c2d12",
+  "lang": "pa",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
